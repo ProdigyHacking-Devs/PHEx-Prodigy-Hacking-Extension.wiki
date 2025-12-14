@@ -1,4 +1,4 @@
-# Welcome to the PHEx-Prodigy-Hacking-Extension wiki!
+# Welcome to the Chrome Extension wiki!
 
 ## This wiki will have the following:
 
