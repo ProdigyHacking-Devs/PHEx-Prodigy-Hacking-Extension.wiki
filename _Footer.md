@@ -1,1 +1,1 @@
-Report an issue if these did not work either.
+Report an issue if the advanced troubleshooting guide did not work either.
