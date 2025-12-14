@@ -1,6 +1,6 @@
-# Welcome to the Chrome Extension wiki!
+# Welcome to the PHEx Extension wiki!
 
 ## This wiki will have the following:
 
 ### - How to install and use the extension.
-### - Troubleshooting issues guide.
+### - Troubleshooting issues guide (Basic/Advanced.)
